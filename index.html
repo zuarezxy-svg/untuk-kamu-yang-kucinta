@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#eaf4fb">
+    <meta
+      name="description"
+      content="Sebuah surat kecil dan taman bunga biru untuk seseorang yang istimewa."
+    >
+    <title>Untuk Kamu, dengan Cinta</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="site-video-backdrop" aria-hidden="true">
+      <video
+        class="site-background-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+        tabindex="-1"
+      >
+        <source src="jPP9bjwaZA3d12F_Studio Ghibli Landscape 2 Prob4.mp4" type="video/mp4">
+      </video>
+      <div class="site-video-shade"></div>
+    </div>
+    <div class="intro" id="intro" aria-label="Pembuka Valentine">
+      <div class="intro-particles intro-particles--flowers" id="introFlowers" aria-hidden="true"></div>
+      <div class="intro-particles intro-particles--leaves" id="introLeaves" aria-hidden="true"></div>
+      <div class="bloom-transition" id="bloomTransition" aria-hidden="true">
+        <div class="bloom-shower" id="bloomShower"></div>
+        <img class="bloom-flower bloom-flower--one" src="download__1_-removebg-preview.png" alt="">
+        <img class="bloom-flower bloom-flower--two" src="download-removebg-preview.png" alt="">
+        <img class="bloom-flower bloom-flower--three" src="download__2_-removebg-preview.png" alt="">
+      </div>
+      <div class="intro-content">
+        <span class="intro-kicker">sebuah kejutan kecil untukmu</span>
+        <h1 class="intro-title">Ada taman yang <em>ingin kutunjukkan.</em></h1>
+        <p class="intro-caption">Bunga-bunga ini mekar khusus untukmu.</p>
+        <p class="intro-caption">didalem ga ada dimsum mentai.</p>
+        <button class="enter-button" id="enterSite" type="button">
+          <span>Masuk ke taman</span>
+          <span aria-hidden="true">♡</span>
+        </button>
+        <span class="intro-hint">sentuh tombolnya untuk membuka</span>
+      </div>
+    </div>
+
+    <main class="page" id="mainContent" aria-hidden="true" inert>
+      <div class="ambient ambient--one" aria-hidden="true"></div>
+      <div class="ambient ambient--two" aria-hidden="true"></div>
+      <div class="sparkle sparkle--one" aria-hidden="true">✦</div>
+      <div class="sparkle sparkle--two" aria-hidden="true">✧</div>
+
+      <header class="topbar">
+        <a class="wordmark" href="#home" aria-label="Kembali ke atas">
+          <span class="wordmark-flower">✿</span>
+          <span>untuk pacarku tercinta airin</span>
+        </a>
+        <div class="topbar-actions">
+          <span class="topbar-note">10 April, dan seterusnya</span>
+          <div class="music-player">
+            <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false" aria-label="Putar lagu About You">
+              <span class="music-icon" aria-hidden="true">♫</span>
+              <span id="musicLabel">Putar lagu</span>
+            </button>
+            <span class="music-title">About You · The 1975</span>
+            <span class="music-status" id="musicStatus" role="status" aria-live="polite"></span>
+            <audio id="backgroundMusic" autoplay loop preload="metadata">
+              <source src="The 1975 - About You (Official).mp3" type="audio/mpeg">
+            </audio>
+          </div>
+        </div>
+      </header>
+
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> surat kecil dari hatiku</p>
+          <h1 tabindex="-1">Di antara banyak hal indah, <em>kamu</em> yang paling aku syukuri.</h1>
+          <p class="hero-description">
+            Hari ini cuma alasan kecil untuk bilang: kehadiranmu membuat hari-hariku
+            terasa lebih hangat, lebih ringan, dan jauh lebih berarti.
+          </p>
+          <button class="letter-button" id="letterButton" type="button" aria-expanded="false" aria-controls="loveNote">
+            <span>Buka surat kecilku</span>
+            <span class="button-heart" aria-hidden="true">♡</span>
+          </button>
+          <p class="signature">dengan banyak sayang, <span>aldy bukan jaehyun yee ♡</span></p>
+        </div>
+
+        <div class="photo-garden" aria-label="Bingkai foto untuk kenangan kalian">
+          <img class="photo-flower photo-flower--one" src="download__1_-removebg-preview.png" alt="">
+          <img class="photo-flower photo-flower--two" src="download-removebg-preview.png" alt="">
+          <img class="photo-flower photo-flower--three" src="download__2_-removebg-preview.png" alt="">
+          <img class="photo-flower photo-flower--four" src="all_credits_to_op__dm_for_removal__𐙚______-removebg-preview.png" alt="">
+          <img class="photo-leaf photo-leaf--one" src="daun.png" alt="">
+          <img class="photo-leaf photo-leaf--two" src="daun1.png" alt="">
+          <img class="photo-leaf photo-leaf--three" src="daun2.png" alt="">
+          <div class="memory-frame">
+            <div class="memory-photo">
+              <img class="photo-preview" id="photoPreview" alt="Foto kenangan yang kamu pilih" hidden>
+              <div class="photo-placeholder" id="photoPlaceholder">
+                <img class="photo-memory" src="awal.jpeg" alt="Foto kenangan awal">
+              </div>
+            </div>
+            <div class="photo-caption">
+              <span class="photo-caption-text">momen favorit kita</span>
+              <input class="photo-input" id="photoInput" type="file" accept="image/*">
+              <label class="photo-upload" for="photoInput">Pilih foto <span aria-hidden="true">＋</span></label>
+            </div>
+            <p class="photo-error" id="photoError" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="story-section" id="cerita">
+        <div class="section-heading">
+          <p class="eyebrow"><span></span> langkah demi langkah</p>
+          <h2>Dari pertama bertemu <em>sampai hari ini.</em></h2>
+          <p class="section-intro">
+            Cerita kita tumbuh dari hal-hal kecil yang selalu ingin kusimpan.
+          </p>
+        </div>
+        <div class="story-timeline">
+          <article class="story-card romantic-reveal">
+            <span class="story-number">01</span>
+            <p class="story-moment">Awal cerita</p>
+            <h3>Saat pertama bertemu</h3>
+            <p>
+              Aku belum tahu bahwa pertemuan sederhana itu akan menjadi salah
+              satu awal paling indah dalam hidupku.
+            </p>
+          </article>
+          <article class="story-card romantic-reveal">
+            <span class="story-number">02</span>
+            <p class="story-moment">Makin dekat</p>
+            <h3>Mulai jadi “kita”</h3>
+            <p>
+              Dari obrolan ringan, tawa kecil, dan perhatian sederhana,
+              perlahan hadir rasa nyaman yang selalu ingin kuulang.
+            </p>
+          </article>
+          <article class="story-card romantic-reveal">
+            <span class="story-number">03</span>
+            <p class="story-moment">Hari ini</p>
+            <h3>Masih memilihmu</h3>
+            <p>
+              Hari ini aku masih ingin mendengar ceritamu, menemani langkahmu,
+              dan membuat lebih banyak kenangan baru bersama.
+            </p>
+          </article>
+        </div>
+
+        <div class="story-bridge romantic-reveal" aria-hidden="true">
+          <span>♡</span>
+          <span>setiap langkah menyimpan cerita</span>
+          <span>✦</span>
+        </div>
+
+        <div class="memory-chapter" id="kenangan">
+          <div class="gallery-heading">
+            <div class="section-heading">
+              <p class="eyebrow"><span></span> album kecil kita</p>
+              <h2>Pajangan kecil <em>kenangan kita.</em></h2>
+              <p class="section-intro">
+                Beberapa kenangan kecil yang selalu ingin kusimpan.
+              </p>
+            </div>
+          </div>
+          <div class="gallery-stage">
+            <div class="gallery-lane gallery-lane--forward" aria-hidden="true">
+              <span class="floating-phrase">kenangan kecil penuh cerita</span>
+              <span class="floating-phrase">senyum yang selalu kurindu</span>
+              <span class="floating-phrase">momen indah milik kita</span>
+              <span class="floating-phrase">hangatnya hari bersamamu</span>
+            </div>
+            <div
+              class="gallery-viewport"
+              id="galleryViewport"
+              tabindex="0"
+              aria-label="Galeri foto kenangan"
+            >
+              <div class="memory-gallery" id="memoryGallery">
+                <div class="memory-gallery-set" id="memoryGallerySet">
+                  <figure class="memory-card romantic-reveal">
+                    <img src="1.jpeg" alt="Foto kenangan pertama" loading="lazy" decoding="async">
+                    <figcaption class="memory-caption">awal cerita, tempat semuanya dimulai</figcaption>
+                  </figure>
+                  <figure class="memory-card romantic-reveal">
+                    <img src="2.jpeg" alt="Foto kenangan kedua" loading="lazy" decoding="async">
+                    <figcaption class="memory-caption">senyum sederhana yang selalu kurindu</figcaption>
+                  </figure>
+                  <figure class="memory-card romantic-reveal">
+                    <img src="3.jpeg" alt="Foto kenangan ketiga" loading="lazy" decoding="async">
+                    <figcaption class="memory-caption">hari istimewa yang ingin kuulang</figcaption>
+                  </figure>
+                  <figure class="memory-card romantic-reveal">
+                    <img src="4.jpeg" alt="Foto kenangan keempat" loading="lazy" decoding="async">
+                    <figcaption class="memory-caption">lebih banyak momen indah yang ingin kusimpan</figcaption>
+                  </figure>
+                </div>
+              </div>
+            </div>
+            <div class="gallery-lane gallery-lane--reverse" aria-hidden="true">
+              <span class="floating-phrase">selalu ada di hati</span>
+              <span class="floating-phrase">bahagia tumbuh bersama kita</span>
+              <span class="floating-phrase">satu cerita banyak rasa</span>
+              <span class="floating-phrase">kita dan semua kenangan</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="little-things">
+        <div class="section-heading">
+          <p class="eyebrow"><span></span> hal-hal kecil</p>
+          <h2>Yang selalu kusuka <em>tentangmu.</em></h2>
+        </div>
+        <div class="little-things-grid">
+          <article class="little-thing">
+            <span aria-hidden="true">✧</span>
+            <h3>Caramu bercerita</h3>
+            <p>Aku bisa mendengarkanmu lama-lama, bahkan tentang hal paling sederhana.</p>
+          </article>
+          <article class="little-thing">
+            <span aria-hidden="true">♡</span>
+            <h3>Caramu peduli</h3>
+            <p>Perhatian kecil darimu selalu berhasil membuat hariku terasa lebih baik.</p>
+          </article>
+          <article class="little-thing">
+            <span aria-hidden="true">✿</span>
+            <h3>Jadi dirimu sendiri</h3>
+            <p>Terima kasih sudah menjadi kamu—orang yang selalu kusyukuri kehadirannya.</p>
+          </article>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <span>dibuat dengan sepenuh hati</span>
+        <span class="footer-heart" aria-hidden="true">♥</span>
+        <span>khusus untukmu</span>
+      </footer>
+    </main>
+
+    <section
+      class="love-note"
+      id="loveNote"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="letterGreeting"
+      aria-hidden="true"
+      tabindex="-1"
+    >
+      <div class="paper-flight" aria-hidden="true">
+        <img class="paper-plane-image" src="pesawat.png" alt="">
+      </div>
+      <article class="letter-paper" id="letterPaper" tabindex="-1">
+        <div class="paper-heading">
+          <span class="note-flower" aria-hidden="true">✿</span>
+          <span class="note-label">secarik surat kecil</span>
+          <button class="letter-close" id="closeLetter" type="button" aria-label="Tutup surat">×</button>
+        </div>
+        <h2 class="letter-greeting" id="letterGreeting">Untuk kamu,</h2>
+        <p class="note-message">
+          Di antara begitu banyak hal indah di dunia, kamu selalu menjadi
+          bagian yang paling ingin kusyukuri. Terima kasih sudah hadir,
+          membuat hari biasa terasa istimewa, dan mengajarkanku bahwa rumah
+          bisa berupa seseorang. Semoga setiap langkahmu dipenuhi bahagia,
+          seperti bahagia yang kamu bawa ke dalam hidupku.
+        </p>
+        <p class="note-signoff">Dengan seluruh sayangku,<br><span>aku ♡</span></p>
+        <span class="paper-heart" aria-hidden="true">♡</span>
+      </article>
+    </section>
+  </body>
+</html>
